@@ -1,0 +1,15 @@
+feature,importance
+temp_conc_hcl,0.1249
+temp_5hcl,0.1236
+temp_water,0.122
+ph_value,0.1187
+iodine_abs520,0.0932
+gas_5hcl,0.0748
+gas_conc_hcl,0.0638
+crystal_form,0.0604
+solubility,0.0541
+ph_group,0.0451
+nh3_precipitate,0.0319
+carbon_deposit,0.0308
+effervescence,0.0294
+iodine_response,0.0273
